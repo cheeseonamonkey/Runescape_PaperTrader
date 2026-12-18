@@ -2424,6 +2424,831 @@
           "value_gp": 100397
         }
       }
+    },
+    {
+      "advisory": {
+        "biases": {
+          "liquidity": 0.0,
+          "macro": 0.0,
+          "mean_reversion": 0.0,
+          "momentum": 0.0,
+          "risk": 0.0
+        },
+        "confidence": 0,
+        "freshness": "stale_cache",
+        "status": "stale_cache"
+      },
+      "at": "2026-12-18T19:43:36.042080+00:00",
+      "health": {
+        "status": "degraded",
+        "warnings": [
+          "advisory_stale_cache"
+        ]
+      },
+      "intelligence": {
+        "economy_brief": "The OSRS market is in a normal patch window with subdued price pressure and elevated breadth. Turnover is modestly positive while liquidity stress remains elevated, and the shallowest book depth is concentrated in high-spread, low-volume names.",
+        "freshness": "stale_cache",
+        "market_mood": "Cautious and range-bound; participants are prioritizing cost of entry and fill probability over aggressive reversion, producing low-volatility, low-alpha conditions.",
+        "regime": "Normal patch window (not an update cycle); deterministic news flow is quiet, macro/microstructure metrics indicate a compressed risk-appetite regime.",
+        "status": "ok",
+        "summary": "Breadth is slightly positive (5.9% advancers) but turnover-weighted pressure is near flat. Market depth is thin and spread dispersion is high, with the thinnest liquidity in lower-tier items. Book conditions favor patient, liquidity-weighted execution; the frontier lab runs a high-risk experimental sleeve while the market maker and velocity wallets pursue carry-and-flow scalps."
+      },
+      "market": {
+        "economy": {
+          "active_share": 0.2191,
+          "advancers": 768,
+          "breadth": -0.0577,
+          "decliners": 862,
+          "extreme_spread_share": 0.6721,
+          "flat": 2222,
+          "liquidity_stress": 0.605,
+          "market_temperature": 32.1,
+          "median_abs_momentum": 0.0,
+          "median_liquidity": 0.5874,
+          "median_momentum": 0.0,
+          "median_spread": 0.134765,
+          "median_turnover_gp_1h": 70245,
+          "median_volume_acceleration": -1.0,
+          "members_turnover_share": 0.9328,
+          "momentum_dispersion": 0.806899,
+          "p90_volume_acceleration": 1.624,
+          "patch": {
+            "hours_since_usual_update": 56.21,
+            "hours_to_usual_update": 111.79,
+            "phase": "normal",
+            "risk": 0.0,
+            "usual_update_at_utc": "2026-12-23T11:30:00+00:00"
+          },
+          "risk_appetite_proxy": 0.4254,
+          "shock_share": 0.263,
+          "spread_dispersion": 14745.289843,
+          "stale_share": 0.6425,
+          "top10_turnover_share": 0.3186,
+          "top1_turnover_share": 0.0735,
+          "top5_turnover_share": 0.2307,
+          "total_turnover_gp_1h": 188102511101,
+          "total_volume_units_1h": 89123449,
+          "turnover_gini": 0.958,
+          "turnover_hhi": 0.017018,
+          "turnover_weighted_breadth": 0.0735,
+          "turnover_weighted_price_pressure": -0.001636,
+          "turnover_weighted_spread": 0.02098,
+          "turnover_weighted_volume_imbalance": 0.0197
+        },
+        "median_top_momentum": -0.003576,
+        "total_turnover_gp_1h": 188102511101,
+        "tracked_items": 3852
+      },
+      "run_id": "50374078821",
+      "version": "0.5",
+      "wallets": {
+        "frontier": {
+          "cash_gp": 50126,
+          "liquid_gp": 50126,
+          "net_worth_gp": 50126,
+          "portfolio_metrics": {
+            "cash_share": 1.0,
+            "cost_basis_gp": 0,
+            "exposure_share": 0.0,
+            "gross_exposure_gp": 0,
+            "inventory_pnl_gp": 0,
+            "largest_position_share": 0,
+            "liquid_gp": 50126,
+            "mean_holding_hours": 0,
+            "mean_unrealized_roi": 0,
+            "net_worth_gp": 50126,
+            "position_hhi": 0,
+            "position_slot_utilization": 0.0,
+            "winning_position_share": 0
+          },
+          "positions": 0,
+          "realized_pnl_gp": -9948676,
+          "return_pct": -0.994987,
+          "trades": [
+            {
+              "at": "2026-12-18T19:43:35.951493+00:00",
+              "held_hours": 4.75,
+              "item_id": 24615,
+              "market_move_roi": 0.084746,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.095457,
+                "entry_liquidation_unit": 59,
+                "entry_score": 79.949,
+                "exit_liquidation_unit": 64,
+                "stop_loss": -0.045,
+                "take_profit": 0.012
+              },
+              "name": "Blighted teleport spell sack",
+              "pnl_gp": 2,
+              "qty": 1,
+              "quote_age_minutes": 1.7,
+              "reason": "take_profit",
+              "reasoning": "Net liquidation ROI +3.23% cleared the take-profit hurdle after 4.8h.",
+              "roi": 0.032258,
+              "side": "SELL",
+              "unit_price": 64,
+              "wallet": "frontier"
+            }
+          ],
+          "unrealized_pnl_gp": 0,
+          "value_gp": 50126
+        },
+        "market_maker": {
+          "cash_gp": 350979,
+          "liquid_gp": 350979,
+          "net_worth_gp": 567614,
+          "portfolio_metrics": {
+            "cash_share": 0.6183,
+            "cost_basis_gp": 221777,
+            "exposure_share": 0.3817,
+            "gross_exposure_gp": 216635,
+            "inventory_pnl_gp": -5142,
+            "largest_position_share": 0.2997,
+            "liquid_gp": 350979,
+            "mean_holding_hours": 0,
+            "mean_unrealized_roi": -0.023165,
+            "net_worth_gp": 567614,
+            "position_hhi": 0.2033,
+            "position_slot_utilization": 0.6429,
+            "winning_position_share": 0.0
+          },
+          "positions": 9,
+          "realized_pnl_gp": -9427244,
+          "return_pct": -0.943239,
+          "trades": [
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 11.64,
+              "item_id": 101,
+              "market_move_roi": 0.030979,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.021595,
+                "entry_liquidation_unit": 1614,
+                "entry_score": 147.575,
+                "exit_liquidation_unit": 1664,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Irit potion (unf)",
+              "pnl_gp": 468,
+              "qty": 36,
+              "quote_age_minutes": 6.0,
+              "reason": "capital_rotation",
+              "reasoning": "Opportunity fell out of the current eligibility set after 11.6h; capital recycled.",
+              "roi": 0.007874,
+              "side": "SELL",
+              "unit_price": 1664,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 1731,
+              "market_move_roi": -0.13984,
+              "math": {
+                "current_score": 126.28,
+                "entry_expected_roi": 0.036264,
+                "entry_liquidation_unit": 2131,
+                "entry_score": 156.173,
+                "exit_liquidation_unit": 1833,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Amulet of power",
+              "pnl_gp": -10121,
+              "qty": 29,
+              "quote_age_minutes": 1.7,
+              "reason": "stop_loss",
+              "reasoning": "Market-move ROI -13.98% breached the adverse-move stop after 4.8h.",
+              "roi": -0.159945,
+              "side": "SELL",
+              "unit_price": 1833,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 13508,
+              "market_move_roi": -0.051198,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.044418,
+                "entry_liquidation_unit": 3965,
+                "entry_score": 152.014,
+                "exit_liquidation_unit": 3762,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Ensouled abyssal head",
+              "pnl_gp": -1776,
+              "qty": 6,
+              "quote_age_minutes": 1.8,
+              "reason": "stop_loss",
+              "reasoning": "Market-move ROI -5.12% breached the adverse-move stop after 4.8h.",
+              "roi": -0.072942,
+              "side": "SELL",
+              "unit_price": 3762,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 25775,
+              "market_move_roi": 0.039141,
+              "math": {
+                "current_score": null,
+                "entry_expected_roi": 0.059295,
+                "entry_liquidation_unit": 1584,
+                "entry_score": 149.811,
+                "exit_liquidation_unit": 1646,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Abyssal ashes",
+              "pnl_gp": 125,
+              "qty": 5,
+              "quote_age_minutes": 1.7,
+              "reason": "take_profit",
+              "reasoning": "Net liquidation ROI +1.54% cleared the take-profit hurdle after 4.8h.",
+              "roi": 0.015423,
+              "side": "SELL",
+              "unit_price": 1646,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 23694,
+              "market_move_roi": 0.071176,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.064416,
+                "entry_liquidation_unit": 3962,
+                "entry_score": 149.231,
+                "exit_liquidation_unit": 4244,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Divine super combat potion(1)",
+              "pnl_gp": 2646,
+              "qty": 14,
+              "quote_age_minutes": 7.7,
+              "reason": "take_profit",
+              "reasoning": "Net liquidation ROI +4.66% cleared the take-profit hurdle after 4.8h.",
+              "roi": 0.046609,
+              "side": "SELL",
+              "unit_price": 4244,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 575,
+              "market_move_roi": 0.019264,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.03295,
+                "entry_liquidation_unit": 1142,
+                "entry_score": 148.684,
+                "exit_liquidation_unit": 1164,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Earth orb",
+              "pnl_gp": -65,
+              "qty": 13,
+              "quote_age_minutes": 2.0,
+              "reason": "capital_rotation",
+              "reasoning": "Opportunity fell out of the current eligibility set after 4.8h; capital recycled.",
+              "roi": -0.004277,
+              "side": "SELL",
+              "unit_price": 1164,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 2487,
+              "market_move_roi": 0.0,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.02943,
+                "entry_liquidation_unit": 1290,
+                "entry_score": 148.22,
+                "exit_liquidation_unit": 1290,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Blue d'hide vambraces",
+              "pnl_gp": -62,
+              "qty": 2,
+              "quote_age_minutes": 2.5,
+              "reason": "capital_rotation",
+              "reasoning": "Opportunity fell out of the current eligibility set after 4.8h; capital recycled.",
+              "roi": -0.023467,
+              "side": "SELL",
+              "unit_price": 1290,
+              "wallet": "market_maker"
+            },
+            {
+              "at": "2026-12-18T19:43:35.919998+00:00",
+              "held_hours": 4.75,
+              "item_id": 5371,
+              "market_move_roi": 0.135762,
+              "math": {
+                "current_score": 0,
+                "entry_expected_roi": 0.076201,
+                "entry_liquidation_unit": 302,
+                "entry_score": 134.045,
+                "exit_liquidation_unit": 343,
+                "stop_loss": -0.03,
+                "take_profit": 0.009
+              },
+              "name": "Willow sapling",
+              "pnl_gp": 99,
+              "qty": 3,
+              "quote_age_minutes": 1.9,
+              "reason": "take_profit",
+              "reasoning": "Net liquidation ROI +10.65% cleared the take-profit hurdle after 4.8h.",
+              "roi": 0.106452,
+              "side": "SELL",
+              "unit_price": 343,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 212,
+              "completion_probability": 0.6866,
+              "conviction": 0.8343,
+              "cost_gp": 66480,
+              "entry_fill_probability": 0.8357,
+              "expected_roi": 0.032405,
+              "fill_model": "expected_quantity",
+              "item_id": 31916,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 0.49,
+                "kelly_fraction_proxy": 0.2848,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 36.39
+              },
+              "name": "Dragon cannonball",
+              "order_qty": 72,
+              "qty": 60,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +3.24%, conviction 83%; strongest score terms: edge +96.0, liquidity +24.7, cross_factor +11.2.",
+              "risk_budget_pct": 0.1405,
+              "score": 156.901,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.933,
+                "reversion": -0.0152,
+                "shock": 0,
+                "trend": 0.8
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 24.714
+                },
+                {
+                  "factor": "cross_factor",
+                  "points": 11.154
+                }
+              ],
+              "unit_price": 1108,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 13,
+              "completion_probability": 0.5967,
+              "conviction": 0.8304,
+              "cost_gp": 35530,
+              "entry_fill_probability": 0.7791,
+              "expected_roi": 0.040069,
+              "fill_model": "expected_quantity",
+              "item_id": 26997,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 2.04,
+                "kelly_fraction_proxy": 0.2824,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 144.4
+              },
+              "name": "Ensouled hellhound head",
+              "order_qty": 13,
+              "qty": 10,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +4.01%, conviction 83%; strongest score terms: edge +96.0, liquidity +22.3, cross_factor +10.8.",
+              "risk_budget_pct": 0.1353,
+              "score": 152.639,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.902,
+                "reversion": -0.0316,
+                "shock": 0,
+                "trend": 0.8
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 22.263
+                },
+                {
+                  "factor": "cross_factor",
+                  "points": 10.762
+                }
+              ],
+              "unit_price": 3553,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 4,
+              "completion_probability": 0.5704,
+              "conviction": 0.8248,
+              "cost_gp": 24110,
+              "entry_fill_probability": 0.7474,
+              "expected_roi": 0.026798,
+              "fill_model": "expected_quantity",
+              "item_id": 32029,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 6.66,
+                "kelly_fraction_proxy": 0.2485,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 329.72
+              },
+              "name": "Large mithril keel parts",
+              "order_qty": 4,
+              "qty": 2,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +2.68%, conviction 82%; strongest score terms: edge +96.0, liquidity +22.5, cross_factor +10.8.",
+              "risk_budget_pct": 0.1358,
+              "score": 152.522,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.9053,
+                "reversion": -0.0298,
+                "shock": 0,
+                "trend": 0.8
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 22.527
+                },
+                {
+                  "factor": "cross_factor",
+                  "points": 10.804
+                }
+              ],
+              "unit_price": 12055,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 75,
+              "completion_probability": 0.5306,
+              "conviction": 0.8378,
+              "cost_gp": 56672,
+              "entry_fill_probability": 0.7274,
+              "expected_roi": 0.059179,
+              "fill_model": "expected_quantity",
+              "item_id": 11095,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 1.19,
+                "kelly_fraction_proxy": 0.2864,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 120.97
+              },
+              "name": "Abyssal bracelet(5)",
+              "order_qty": 39,
+              "qty": 28,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +5.92%, conviction 84%; strongest score terms: edge +96.0, liquidity +24.1, cross_factor +11.1.",
+              "risk_budget_pct": 0.1394,
+              "score": 150.626,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.9258,
+                "reversion": -0.019,
+                "shock": 0,
+                "trend": 0.8
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 24.144
+                },
+                {
+                  "factor": "cross_factor",
+                  "points": 11.063
+                }
+              ],
+              "unit_price": 2024,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 23,
+              "completion_probability": 0.5048,
+              "conviction": 0.8358,
+              "cost_gp": 17890,
+              "entry_fill_probability": 0.7069,
+              "expected_roi": 0.04642,
+              "fill_model": "expected_quantity",
+              "item_id": 22443,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 5.32,
+                "kelly_fraction_proxy": 0.2673,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 420.54
+              },
+              "name": "Cadantine blood potion (unf)",
+              "order_qty": 4,
+              "qty": 2,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +4.64%, conviction 84%; strongest score terms: edge +96.0, liquidity +24.7, cross_factor +11.2.",
+              "risk_budget_pct": 0.1405,
+              "score": 149.741,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.933,
+                "reversion": -0.0153,
+                "shock": 0,
+                "trend": 0.8
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 24.708
+                },
+                {
+                  "factor": "cross_factor",
+                  "points": 11.153
+                }
+              ],
+              "unit_price": 8945,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 37,
+              "completion_probability": 0.6218,
+              "conviction": 0.5066,
+              "cost_gp": 13512,
+              "entry_fill_probability": 0.8097,
+              "expected_roi": 0.079923,
+              "fill_model": "expected_quantity",
+              "item_id": 7416,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 2.51,
+                "kelly_fraction_proxy": 0.3271,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 362.49
+              },
+              "name": "Mole claw",
+              "order_qty": 4,
+              "qty": 3,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +7.99%, conviction 51%; strongest score terms: edge +96.0, liquidity +24.4, flow +8.0.",
+              "risk_budget_pct": 0.1183,
+              "score": 145.025,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.9292,
+                "reversion": 0.1046,
+                "shock": 0,
+                "trend": 0.4953
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 24.408
+                },
+                {
+                  "factor": "flow",
+                  "points": 8.0
+                }
+              ],
+              "unit_price": 4504,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 16,
+              "completion_probability": 0.6519,
+              "conviction": 0.5349,
+              "cost_gp": 4241,
+              "entry_fill_probability": 0.8112,
+              "expected_roi": 0.022411,
+              "fill_model": "expected_quantity",
+              "item_id": 29684,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 2.09,
+                "kelly_fraction_proxy": 0.2478,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 97.13
+              },
+              "name": "Guthixian temple teleport",
+              "order_qty": 2,
+              "qty": 1,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +2.24%, conviction 53%; strongest score terms: edge +96.0, liquidity +22.9, freshness +9.5.",
+              "risk_budget_pct": 0.1206,
+              "score": 144.191,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.9105,
+                "reversion": 0.1045,
+                "shock": 0,
+                "trend": 0.5442
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 22.935
+                },
+                {
+                  "factor": "freshness",
+                  "points": 9.5
+                }
+              ],
+              "unit_price": 4241,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 263,
+              "completion_probability": 0.6556,
+              "conviction": 0.4015,
+              "cost_gp": 2270,
+              "entry_fill_probability": 0.8242,
+              "expected_roi": 0.022038,
+              "fill_model": "expected_quantity",
+              "item_id": 31973,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 0.55,
+                "kelly_fraction_proxy": 0.2466,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 25.57
+              },
+              "name": "Mahogany repair kit",
+              "order_qty": 3,
+              "qty": 2,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +2.20%, conviction 40%; strongest score terms: edge +96.0, liquidity +25.2, freshness +8.0.",
+              "risk_budget_pct": 0.1121,
+              "score": 141.155,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.9395,
+                "reversion": 0.1376,
+                "shock": 0,
+                "trend": 0.3369
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 25.224
+                },
+                {
+                  "factor": "freshness",
+                  "points": 8.038
+                }
+              ],
+              "unit_price": 1135,
+              "wallet": "market_maker"
+            },
+            {
+              "ai_prior_points": 0.0,
+              "at": "2026-12-18T19:43:35.920133+00:00",
+              "capacity_qty": 1764,
+              "completion_probability": 0.7148,
+              "conviction": 0.2957,
+              "cost_gp": 1072,
+              "entry_fill_probability": 0.8497,
+              "expected_roi": 0.035634,
+              "fill_model": "expected_quantity",
+              "item_id": 97,
+              "math": {
+                "ai_risk_multiplier": 1.0,
+                "inventory_risk_ev_gp": 0.2,
+                "kelly_fraction_proxy": 0.296,
+                "patch_signal": -0.0,
+                "spread_capture_ev_gp": 19.3
+              },
+              "name": "Harralander potion (unf)",
+              "order_qty": 3,
+              "qty": 2,
+              "reason": "market_maker_rank",
+              "reasoning": "Opened from the ranked opportunity book: EV +3.56%, conviction 30%; strongest score terms: edge +96.0, liquidity +27.0, freshness +8.2.",
+              "risk_budget_pct": 0.1209,
+              "score": 137.099,
+              "side": "BUY",
+              "strategy_lenses": {
+                "carry": 0.9623,
+                "reversion": 0.1801,
+                "shock": 0,
+                "trend": 0.3023
+              },
+              "top_components": [
+                {
+                  "factor": "edge",
+                  "points": 96.0
+                },
+                {
+                  "factor": "liquidity",
+                  "points": 27.021
+                },
+                {
+                  "factor": "freshness",
+                  "points": 8.192
+                }
+              ],
+              "unit_price": 536,
+              "wallet": "market_maker"
+            }
+          ],
+          "unrealized_pnl_gp": -5142,
+          "value_gp": 567614
+        },
+        "velocity": {
+          "cash_gp": 100397,
+          "liquid_gp": 100397,
+          "net_worth_gp": 100397,
+          "portfolio_metrics": {
+            "cash_share": 1.0,
+            "cost_basis_gp": 0,
+            "exposure_share": 0.0,
+            "gross_exposure_gp": 0,
+            "inventory_pnl_gp": 0,
+            "largest_position_share": 0,
+            "liquid_gp": 100397,
+            "mean_holding_hours": 0,
+            "mean_unrealized_roi": 0,
+            "net_worth_gp": 100397,
+            "position_hhi": 0,
+            "position_slot_utilization": 0.0,
+            "winning_position_share": 0
+          },
+          "positions": 0,
+          "realized_pnl_gp": -9899603,
+          "return_pct": -0.98996,
+          "trades": [],
+          "unrealized_pnl_gp": 0,
+          "value_gp": 100397
+        }
+      }
     }
   ]
 }
