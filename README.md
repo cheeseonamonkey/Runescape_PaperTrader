@@ -436,3 +436,5 @@ Read-only deterministic quality pass:
 ```bash
 python3 scripts/longterm_test.py --mode deep
 ```
+
+<img src="https://cheeseonamonkey.goatcounter.com/count?p=/readme/Runescape_PaperTrader" alt="">
