@@ -2,13 +2,13 @@
   "advisory": {
     "age_hours": 0,
     "biases": {
-      "liquidity": 0.0,
-      "macro": 0.0,
-      "mean_reversion": 0.0,
-      "momentum": 0.0,
-      "risk": 0.0
+      "liquidity": -0.18,
+      "macro": 0.05,
+      "mean_reversion": 0.02,
+      "momentum": 0.08,
+      "risk": -0.12
     },
-    "confidence": 0.0,
+    "confidence": 0.58,
     "ensemble": [
       {
         "error": "RuntimeError",
@@ -21,21 +21,88 @@
         "status": "unavailable"
       },
       {
-        "error": "ValueError",
         "label": "free_peer_2",
-        "status": "unavailable"
+        "model": "particle-ai/particle-1:free",
+        "result": {
+          "biases": {
+            "liquidity": -0.18,
+            "macro": 0.05,
+            "mean_reversion": 0.02,
+            "momentum": 0.08,
+            "risk": -0.12
+          },
+          "confidence": 0.58,
+          "item_biases": {
+            "12817": -0.02,
+            "13190": 0.05,
+            "13441": -0.08,
+            "20724": -0.02,
+            "20997": 0.12,
+            "22486": -0.03,
+            "24421": 0.08,
+            "2501": -0.1,
+            "2577": 0.06,
+            "26374": 0.08,
+            "27277": -0.05,
+            "28338": 0.06,
+            "29628": 0.08,
+            "29801": 0.02,
+            "31145": 0.04,
+            "33639": -0.04,
+            "34679": -0.1,
+            "34681": -0.12,
+            "34717": 0.08,
+            "573": -0.06
+          },
+          "patch_risk": 0.08,
+          "rationale": []
+        },
+        "status": "ok",
+        "usage": {
+          "completion_tokens": 520,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 259
+          },
+          "cost": 0,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0,
+            "upstream_inference_cost": 0,
+            "upstream_inference_prompt_cost": 0
+          },
+          "is_byok": false,
+          "prompt_tokens": 12425,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 12945
+        }
       }
     ],
     "freshness": "refreshed",
-    "generated_at": "2026-12-25T17:40:21.662839+00:00",
-    "item_biases": {},
-    "patch_risk": 0.0,
+    "generated_at": "2026-12-25T22:46:28.578668+00:00",
+    "item_biases": {
+      "13441": -0.08,
+      "20997": 0.12,
+      "24421": 0.08,
+      "2501": -0.1,
+      "26374": 0.08,
+      "29628": 0.08,
+      "34679": -0.1,
+      "34681": -0.12,
+      "34717": 0.08
+    },
+    "patch_risk": 0.08,
     "rationale": [],
     "schema": 1,
-    "status": "error",
+    "status": "ok",
     "usage": {}
   },
-  "age_hours": 2964.72,
+  "age_hours": 2969.82,
   "auxiliary": [],
   "economy_brief": "The OSRS market is in a normal patch window with subdued price pressure and elevated breadth. Turnover is modestly positive while liquidity stress remains elevated, and the shallowest book depth is concentrated in high-spread, low-volume names.",
   "freshness": "stale_cache",
